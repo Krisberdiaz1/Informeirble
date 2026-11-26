@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe UNEFA - IR vs BLE</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- HOJA 1: PORTADA -->
+    <div class="hoja portada">
+        <header class="portada-header">
+            <img src="Logo-Unefa.png" alt="Logo UNEFA Izquierda" class="logo">
+            <img src="Logo-Unefa.png" alt="Logo UNEFA Derecha" class="logo">
+        </header>
+
+        <div class="portada-texto-superior">
+            <p>República Bolivariana de Venezuela</p>
+            <p>Ministerio del Poder Popular Para la Defensa</p>
+            <p>Universidad Nacional Experimental Politécnica de la Fuerza Armada Nacional</p>
+            <p>UNEFA - Núcleo Guárico</p>
+            <p>Ingeniería de Sistemas - VIII Semestre</p>
+        </div>
+
+        <div class="portada-titulo">
+            <h1>Los principios de transmisión de datos: Diferencias entre IR y BLE</h1>
+        </div>
+
+        <div class="portada-firmas">
+            <div class="firma-izquierda">
+                <p><strong>Profesor:</strong></p>
+                <p>Raul Blanco</p>
+            </div>
+            <div class="firma-derecha">
+                <p><strong>Bachiller:</strong></p>
+                <p>Krisber Diaz</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- HOJA 2: CONTENIDO -->
+    <div class="hoja contenido">
+        <div class="cuerpo-texto">
+            <h2>Comparativa entre IR (Infrarrojo) y BLE (Bluetooth Low Energy)</h2>
+
+            <p>La diferencia fundamental entre ambas tecnologías radica en el medio de transmisión y la necesidad de línea de visión. El IR utiliza luz infrarroja y requiere un camino directo sin obstáculos entre emisor y receptor, mientras que el BLE utiliza ondas de radio que atraviesan obstáculos como paredes, permitiendo controlar dispositivos sin apuntar directamente.</p>
+
+            <h3>Comparativa técnica</h3>
+
+            <p><strong>Medio y direccionalidad:</strong> El IR usa luz infrarroja no visible y es altamente direccional; necesita apuntar al dispositivo. El BLE usa radiofrecuencia en 2.4 GHz, es omnidireccional y no requiere línea de visión.</p>
+
+            <p><strong>Alcance típico:</strong> El IR tiene un alcance muy limitado, generalmente alrededor de 1 metro (o hasta 10 m en algunos mandos potentes) y se bloquea con facilidad. El BLE suele alcanzar los 10 metros en dispositivos comunes, pudiendo extenderse más según la potencia.</p>
+
+            <p><strong>Topología y uso:</strong> El IR es casi exclusivamente para control punto a punto, como un mando de TV. El BLE permite conexiones punto a punto, redes de muchos a uno (piconet) e incluso mallas (mesh) para domótica.</p>
+
+            <p><strong>Consumo y batería:</strong> Ambos son de bajo consumo. El IR requiere muy poca energía para el LED emisor. El BLE está diseñado específicamente para eficiencia energética extrema, permitiendo funcionar con pilas de botón durante meses o años.</p>
+
+            <p><strong>Interferencias:</strong> El IR es inmune a interferencias de radiofrecuencia (Wi-Fi, etc.) pero le afecta la luz solar directa o luces muy brillantes. El BLE utiliza saltos de frecuencia (AFH) para evitar interferencias con Wi-Fi y otros dispositivos en la banda de 2.4 GHz.</p>
+
+            <h3>Criterios de selección según el uso</h3>
+
+            <p><strong>IR:</strong> Se recomienda cuando se necesita controlar electrodomésticos legacy (TV, aire acondicionado, equipos de música) que solo aceptan comandos infrarrojos. Es barato y no requiere emparejamiento.</p>
+
+            <p><strong>BLE:</strong> Se recomienda cuando se busca controlar dispositivos desde el móvil sin apuntar, integrar aplicaciones, domótica (sensores, cerraduras) o conectar periféricos (auriculares, wearables) donde la eficiencia energética y la penetración de obstáculos son clave.</p>
+        </div>
+
+        <!-- Numeración de página inferior centrada -->
+        <div class="numero-pagina">1</div>
+    </div>
+
+</body>
+</html>

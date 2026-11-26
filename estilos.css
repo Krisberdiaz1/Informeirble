@@ -1,0 +1,211 @@
+/* =========================================
+   CONFIGURACIÓN GENERAL
+   ========================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #d3d3d3; /* Fondo gris claro */
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    min-height: 100vh;
+}
+
+/* =========================================
+   ESTILO DE HOJAS (TAMAÑO CARTA)
+   ========================================= */
+.hoja {
+    background-color: #ffffff;
+    width: 21.59cm;
+    min-height: 27.94cm;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    position: relative;
+    padding: 3cm 3cm 3cm 4cm; /* Superior, Derecho, Inferior, Izquierdo */
+    display: flex;
+    flex-direction: column;
+    font-size: 12pt;
+    color: #000;
+}
+
+/* =========================================
+   PORTADA
+   ========================================= */
+.portada {
+    justify-content: space-between;
+}
+
+.portada-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.portada-header .logo {
+    width: 40px;
+    height: auto;
+}
+
+.portada-texto-superior {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 12pt;
+    line-height: 1.3;
+    margin-top: 20px;
+}
+
+.portada-texto-superior p {
+    margin: 2px 0;
+}
+
+.portada-titulo {
+    text-align: center;
+    margin: auto 0;
+    padding: 20px 0;
+}
+
+.portada-titulo h1 {
+    font-size: 18pt;
+    font-weight: bold;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.portada-firmas {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding-bottom: 20px;
+    font-size: 12pt;
+    text-align: center;
+}
+
+.firma-izquierda,
+.firma-derecha {
+    width: 45%;
+}
+
+.firma-izquierda p,
+.firma-derecha p {
+    margin: 2px 0;
+}
+
+/* =========================================
+   CONTENIDO (HOJAS SIGUIENTES)
+   ========================================= */
+.contenido {
+    padding-bottom: 2cm; /* Espacio extra para numeración */
+}
+
+.cuerpo-texto {
+    flex: 1;
+}
+
+.cuerpo-texto h2 {
+    font-size: 14pt;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    line-height: 1.5;
+}
+
+.cuerpo-texto h3 {
+    font-size: 12pt;
+    font-weight: bold;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.cuerpo-texto p {
+    font-size: 12pt;
+    text-align: justify;
+    line-height: 1.5;
+    text-indent: 1.25cm;
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   NUMERACIÓN DE PÁGINA
+   ========================================= */
+.numero-pagina {
+    position: absolute;
+    bottom: 1.5cm;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 12pt;
+    font-family: 'Times New Roman', Times, serif;
+    color: #000;
+}
+
+/* =========================================
+   RESPONSIVE (MÓVILES Y TABLETAS)
+   ========================================= */
+@media screen and (max-width: 900px) {
+    body {
+        padding: 10px 0;
+    }
+
+    .hoja {
+        width: 100%;
+        max-width: 100%;
+        min-height: auto;
+        padding: 2cm 1.5cm 2cm 2cm; /* Márgenes reducidos para pantallas pequeñas */
+        margin-bottom: 15px;
+        box-shadow: none;
+        border-bottom: 2px solid #ccc;
+    }
+
+    .portada-titulo h1 {
+        font-size: 15pt;
+    }
+
+    .portada-texto-superior {
+        font-size: 10pt;
+    }
+
+    .cuerpo-texto p,
+    .portada-firmas {
+        font-size: 11pt;
+    }
+
+    .numero-pagina {
+        bottom: 0.8cm;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .hoja {
+        padding: 1.5cm 1cm 1.5cm 1.2cm;
+    }
+
+    .portada-titulo h1 {
+        font-size: 13pt;
+    }
+
+    .portada-texto-superior {
+        font-size: 9pt;
+    }
+
+    .cuerpo-texto p,
+    .portada-firmas {
+        font-size: 10.5pt;
+    }
+
+    .cuerpo-texto h2 {
+        font-size: 12pt;
+    }
+
+    .cuerpo-texto h3 {
+        font-size: 11pt;
+    }
+}
